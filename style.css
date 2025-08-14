@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+*{
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+
+ img{
+      width: 500px;
+      border-radius: 10px;
+ }
+
+ body{
+    align-items: center;
+   max-width: 700px;
+   margin-inline: auto;
+   margin-block: 64px;
+   padding: 40px;
+   border-radius: 26px;
+   background-color: #F4F0EA;
+    color: #798252;
+    font-family: "Cabin", sans-serif;
+    font-weight: 400;
+ }
+ header {
+    padding: 2rem;
+    background-color: #331F19;
+    text-align: center;
+ }
+
+main {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background-color: #331F19;
+}
+
+h2 {
+    color: #798252;
+    font-size: 1.2rem;
+}
+
+a{
+    color:#798252;
+    margin-block: 10px;
+   margin-bottom: 15px;
+}
+ol {
+    margin-left: 1.5rem;
+}
+
+ol li {
+    padding: 0.2rem;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+
+
